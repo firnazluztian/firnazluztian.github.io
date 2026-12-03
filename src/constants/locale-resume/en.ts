@@ -233,6 +233,27 @@ export const resumeEn: Resume = {
         ],
       },
       {
+        title: "Vibe House",
+        summary:
+          "Paste a public URL and get Core Web Vitals plus a vibe-coded estimate with evidence. Scores are estimates, never verdicts.",
+        description:
+          "Built Vibe House end to end as a public URL scanner: Vite + React 19 + TypeScript and Tailwind 4 on the client; Vercel Node `/api` for ranked and free scans; Google PageSpeed Insights for metrics; a deterministic vibe score with an optional Claude Haiku nudge of ±10; Supabase for ranked scans and the leaderboard. Ranked scans persist a landing page. Free scans return PageSpeed only, with history kept in the browser.",
+        role: "Full Stack Engineer",
+        yearPublished: 2026,
+        origin: "self-initiated",
+        isGroupProject: false,
+        impact:
+          "Shipped a live scanner that returns performance diagnostics and a grounded vibe estimate, with SSRF checks on user URLs and untrusted page text stripped before it reaches the model.",
+        learnings: [
+          "Blocking private, metadata, and link-local targets, and re-checking redirects, so a user-supplied URL cannot reach internal hosts.",
+          "Keeping judgment bounded: a deterministic score first, then a model nudge of ±10, so injected page text cannot rewrite the metric.",
+          "Retrieving authored rubric chunks after evidence IDs fire, so the roast cites the rubric instead of inventing criteria.",
+        ],
+        demo: "https://vibehouseai.vercel.app/",
+        link: "https://github.com/firnazluztian/vibehouse",
+        imgs: [],
+      },
+      {
         title: "Money Pls",
         summary:
           "Self-reported personal finance diary: log any asset without a bank login, see net worth and cashflow health, and confirm a receipt amount before it hits the book.",
@@ -316,24 +337,24 @@ export const resumeEn: Resume = {
         ],
       },
       {
-        title: "Design System",
+        title: "Kiichan Design System",
         summary:
-          "Architected a production React design system for a startup—Atomic Design structure, Tailwind token layer, published to npm, and adopted across multiple product surfaces.",
+          "Shared React UI library for Kiichan apps: Atomic Design, Tailwind tokens, Storybook, and GitHub release tags consumed as @kiichan/design-system.",
         description:
-          "Owned the full design-system lifecycle for a startup product suite: defined token and component contracts, built composable React primitives on Tailwind CSS using Atomic Design (atoms through organisms), documented usage patterns, and shipped a versioned npm package consumed by multiple apps to unify UI velocity and visual consistency.",
+          "Owned the design-system lifecycle for Kiichan: token and component contracts, composable React primitives on Tailwind using Atomic Design (atoms through organisms), Storybook docs, and a versioned package published by GitHub release tag. Peers support React 18 and React 19. Product apps pin one tag and share the same UI.",
         role: "Lead Frontend Engineer & Design System Architect",
         yearPublished: 2025,
         origin: "self-initiated",
         isGroupProject: false,
         impact:
-          "Centralized shared UI in a versioned npm package adopted by multiple consuming apps—cutting duplicate component work, standardizing interaction patterns, and giving the team a single source of truth for faster, consistent feature delivery.",
+          "Centralized shared UI in one versioned package so consuming apps stop rebuilding the same components, and a release tag is the contract for what ships.",
         learnings: [
-          "Balancing composition vs. configuration in component APIs built for library consumers.",
-          "Package boundaries, semantic versioning, and publish workflows for npm distribution.",
-          "Token-first theming with Tailwind and structuring Atomic Design tiers for cross-app adoption.",
+          "Balancing composition and configuration in component APIs built for other apps, not a single product.",
+          "SemVer and GitHub release tags so each app pins a known build instead of a floating main branch.",
+          "Token-first theming with Tailwind, and Atomic Design tiers that stay stable across React 18 and React 19.",
         ],
         demo: "https://firnazdev-design-system.vercel.app/",
-        link: "https://firnazdev-design-system.vercel.app/",
+        link: "https://github.com/firnazluztian/my-design-system",
         imgs: [
           '/img/web/designsystem1.png',
           '/img/web/designsystem2.png',

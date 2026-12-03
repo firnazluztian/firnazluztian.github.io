@@ -232,6 +232,27 @@ export const resumeJp: Resume = {
         ],
       },
       {
+        title: "Vibe House",
+        summary:
+          "公開URLを貼ると、Core Web Vitalsと根拠つきのvibe-coded推定が返ります。スコアは推定であり、判定ではありません。",
+        description:
+          "公開URLスキャナーとしてVibe Houseをエンドツーエンドで構築。クライアントはVite + React 19 + TypeScript、Tailwind 4。Vercel Node `/api`でrankedとfreeのスキャン。指標はGoogle PageSpeed Insights。決定的なvibeスコアに、任意でClaude Haikuが±10だけ補正。rankedスキャンとリーダーボードはSupabase。rankedはランディングページを保存。freeはPageSpeedのみで、履歴はブラウザ側。",
+        role: "フルスタックエンジニア",
+        yearPublished: 2026,
+        origin: "self-initiated",
+        isGroupProject: false,
+        impact:
+          "パフォーマンス診断と根拠のあるvibe推定を返すライブスキャナーを出荷。ユーザーURLはSSRF検査し、信頼できないページ本文はモデルに渡す前に削る。",
+        learnings: [
+          "private、metadata、link-localを遮断し、リダイレクトをホップごとに再検査して、ユーザーURLが内部ホストに届かないようにする。",
+          "判断を境界づける。先に決定的スコア、その後モデルは±10だけ。注入されたページ本文が指標を書き換えられない。",
+          "証拠IDが発火したあと、書いたルーブリックの断片を取り出す。roastは基準を発明せず、ルーブリックを引用する。",
+        ],
+        demo: "https://vibehouseai.vercel.app/",
+        link: "https://github.com/firnazluztian/vibehouse",
+        imgs: [],
+      },
+      {
         title: "Money Pls",
         summary:
           "自己申告の家計日記。銀行ログインなしで任意の資産を記録し、純資産とキャッシュフローの健全性を確認し、レシート金額は確定するまで帳簿に入れません。",
@@ -304,24 +325,24 @@ export const resumeJp: Resume = {
         imgs: ["/img/web/oscar1.png", "/img/web/oscar2.png"],
       },
       {
-        title: "Design System",
+        title: "Kiichan Design System",
         summary:
-          "スタートアップ向け本番Reactデザインシステムを設計—Atomic Design構造、Tailwindトークン層、npm公開、複数プロダクト面での採用。",
+          "Kiichanアプリ向け共有React UIライブラリ。Atomic Design、Tailwindトークン、Storybook、GitHubリリースタグで @kiichan/design-system として消費。",
         description:
-          "スタートアップ製品スイートのデザインシステム全ライフサイクルを担当。トークン／コンポーネント契約を定義し、Tailwind CSS上でAtomic Design（atom〜organism）の合成可能なReactプリミティブを構築。利用パターンを文書化し、複数アプリが消費するバージョン付きnpmパッケージとして出荷し、UI速度と視覚的一貫性を統一。",
+          "Kiichanのデザインシステム全ライフサイクルを担当。トークンとコンポーネント契約、Tailwind上のAtomic Design（atom〜organism）で合成可能なReactプリミティブ、Storybookの文書、GitHubリリースタグで公開するバージョン付きパッケージ。ピアはReact 18とReact 19。プロダクトアプリは一つのタグをピンし、同じUIを共有する。",
         role: "Lead Frontend Engineer & Design System Architect",
         yearPublished: 2025,
         origin: "self-initiated",
         isGroupProject: false,
         impact:
-          "共有UIを複数消費アプリが採用するバージョン付きnpmパッケージに集約—重複コンポーネント作業を削減し、インタラクションパターンを標準化し、より速く一貫した機能デリバリーの単一の真実源を提供。",
+          "共有UIを一つのバージョン付きパッケージに集約し、消費アプリが同じコンポーネントを作り直さなくて済むようにした。リリースタグが出荷の契約になる。",
         learnings: [
-          "ライブラリ消費者向けコンポーネントAPIにおけるcompositionとconfigurationのバランス。",
-          "npm配布のためのパッケージ境界、セマンティックバージョニング、公開ワークフロー。",
-          "Tailwindによるトークンファーストなテーマと、クロスアプ採用向けAtomic Design階層設計。",
+          "単一プロダクトではなく他アプリ向けのコンポーネントAPIで、compositionとconfigurationのバランスを取る。",
+          "SemVerとGitHubリリースタグで、各アプリが動くmainではなく既知のビルドをピンする。",
+          "Tailwindのトークンファーストなテーマと、React 18とReact 19で崩れないAtomic Designの階層。",
         ],
         demo: "https://firnazdev-design-system.vercel.app/",
-        link: "https://firnazdev-design-system.vercel.app/",
+        link: "https://github.com/firnazluztian/my-design-system",
         imgs: [
           "/img/web/designsystem1.png",
           "/img/web/designsystem2.png",

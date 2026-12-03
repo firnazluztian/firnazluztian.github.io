@@ -232,6 +232,27 @@ export const resumeId: Resume = {
         ],
       },
       {
+        title: "Vibe House",
+        summary:
+          "Tempel URL publik, dapatkan Core Web Vitals plus estimasi vibe-coded beserta bukti. Skor adalah estimasi, bukan vonis.",
+        description:
+          "Membangun Vibe House end-to-end sebagai pemindai URL publik: Vite + React 19 + TypeScript dan Tailwind 4 di klien; Vercel Node `/api` untuk scan ranked dan free; Google PageSpeed Insights untuk metrik; skor vibe deterministik dengan dorongan opsional Claude Haiku sebesar ±10; Supabase untuk scan ranked dan leaderboard. Scan ranked menyimpan landing page. Scan free hanya mengembalikan PageSpeed, dengan riwayat di browser.",
+        role: "Full Stack Engineer",
+        yearPublished: 2026,
+        origin: "self-initiated",
+        isGroupProject: false,
+        impact:
+          "Merilis pemindai live yang mengembalikan diagnostik performa dan estimasi vibe yang beralas, dengan pemeriksaan SSRF pada URL pengguna dan teks halaman yang tidak tepercaya dibersihkan sebelum sampai ke model.",
+        learnings: [
+          "Memblokir target private, metadata, dan link-local, lalu memeriksa ulang redirect, agar URL dari pengguna tidak bisa mencapai host internal.",
+          "Menjaga penilaian tetap terbatas: skor deterministik dulu, lalu dorongan model ±10, sehingga teks halaman yang disuntikkan tidak bisa menulis ulang metrik.",
+          "Mengambil potongan rubrik yang ditulis sendiri setelah ID bukti muncul, agar roast mengutip rubrik alih-alih mengarang kriteria.",
+        ],
+        demo: "https://vibehouseai.vercel.app/",
+        link: "https://github.com/firnazluztian/vibehouse",
+        imgs: [],
+      },
+      {
         title: "Money Pls",
         summary:
           "Buku keuangan pribadi yang dilaporkan sendiri: catat aset apa pun tanpa login bank, lihat kekayaan bersih dan kesehatan arus kas, lalu konfirmasi nominal struk sebelum masuk buku.",
@@ -304,24 +325,24 @@ export const resumeId: Resume = {
         imgs: ["/img/web/oscar1.png", "/img/web/oscar2.png"],
       },
       {
-        title: "Design System",
+        title: "Kiichan Design System",
         summary:
-          "Merancang design system React produksi untuk startup—struktur Atomic Design, lapisan token Tailwind, dipublish ke npm, dan diadopsi di banyak permukaan produk.",
+          "Library UI React bersama untuk aplikasi Kiichan: Atomic Design, token Tailwind, Storybook, dan tag rilis GitHub yang dikonsumsi sebagai @kiichan/design-system.",
         description:
-          "Memiliki siklus hidup design system penuh untuk suite produk startup: mendefinisikan kontrak token dan komponen, membangun primitif React yang dapat dikomposisi di Tailwind CSS dengan Atomic Design (atom hingga organism), mendokumentasikan pola penggunaan, dan merilis paket npm berversi yang dikonsumsi banyak aplikasi untuk menyatukan kecepatan UI dan konsistensi visual.",
+          "Memiliki siklus hidup design system Kiichan: kontrak token dan komponen, primitif React yang dapat dikomposisi di Tailwind dengan Atomic Design (atom hingga organism), dokumentasi Storybook, dan paket berversi yang dipublikasikan lewat tag rilis GitHub. Peer mendukung React 18 dan React 19. Aplikasi produk mem-pin satu tag dan memakai UI yang sama.",
         role: "Lead Frontend Engineer & Design System Architect",
         yearPublished: 2025,
         origin: "self-initiated",
         isGroupProject: false,
         impact:
-          "Memusatkan UI bersama dalam paket npm berversi yang diadopsi banyak aplikasi konsumen—mengurangi kerja komponen duplikat, menstandarkan pola interaksi, dan memberi tim satu sumber kebenaran untuk pengiriman fitur yang lebih cepat dan konsisten.",
+          "Memusatkan UI bersama dalam satu paket berversi agar aplikasi konsumen berhenti membangun ulang komponen yang sama, dan tag rilis menjadi kontrak untuk apa yang dikirim.",
         learnings: [
-          "Menyeimbangkan composition vs. configuration dalam API komponen untuk konsumen library.",
-          "Batas paket, semantic versioning, dan alur publish untuk distribusi npm.",
-          "Theming token-first dengan Tailwind dan struktur tier Atomic Design untuk adopsi lintas aplikasi.",
+          "Menyeimbangkan composition dan configuration dalam API komponen yang dibuat untuk aplikasi lain, bukan satu produk.",
+          "SemVer dan tag rilis GitHub agar setiap aplikasi mem-pin build yang diketahui, bukan cabang main yang bergerak.",
+          "Theming token-first dengan Tailwind, dan tier Atomic Design yang tetap stabil di React 18 dan React 19.",
         ],
         demo: "https://firnazdev-design-system.vercel.app/",
-        link: "https://firnazdev-design-system.vercel.app/",
+        link: "https://github.com/firnazluztian/my-design-system",
         imgs: [
           "/img/web/designsystem1.png",
           "/img/web/designsystem2.png",
