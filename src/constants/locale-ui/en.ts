@@ -18,6 +18,7 @@ export const uiEn: PortfolioUi = {
       "Frontend architecture for high-scale products, translated into measurable performance, resilient systems, and premium UX execution. Experienced in global teams and remote work.",
     learnMore: "Learn More",
     downloadResume: "Download Resume",
+    talkToAgent: "Talk to Firnaz agent",
     languageLabel: "Language",
   },
   about: {

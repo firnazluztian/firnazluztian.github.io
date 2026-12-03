@@ -17,6 +17,7 @@ export interface PortfolioUi {
     tagline: string;
     learnMore: string;
     downloadResume: string;
+    talkToAgent: string;
     languageLabel: string;
   };
   about: {

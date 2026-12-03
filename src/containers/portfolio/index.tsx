@@ -15,6 +15,7 @@ import { PortfolioNav } from "./components/portfolio-nav";
 import { SectionShell } from "./components/section-shell";
 import { PortfolioProjectCard } from "./components/portfolio-project-card";
 import { TerminalWindowFrame } from "./components/terminal-window-frame";
+import { TalkToAgentFloat, TalkToAgentLink } from "./components/talk-to-agent";
 import { TimelineRail } from "./components/timeline-rail";
 import { TypeWriter } from "@/components/motion/motions";
 import { LocaleProvider, useLocale } from "@/context/locale-context";
@@ -94,6 +95,7 @@ function PortfolioContent() {
       />
       <LocaleSwitcher />
       <PortfolioNav sections={sectionAnchors} />
+      <TalkToAgentFloat label={ui.hero.talkToAgent} />
 
       <section
         id="home"
@@ -168,6 +170,7 @@ function PortfolioContent() {
               >
                 {ui.hero.downloadResume}
               </a>
+              <TalkToAgentLink label={ui.hero.talkToAgent} />
             </motion.div>
           </motion.div>
         </div>

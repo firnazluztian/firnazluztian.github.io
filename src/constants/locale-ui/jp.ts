@@ -18,6 +18,7 @@ export const uiJp: PortfolioUi = {
       "大規模プロダクト向けフロントエンドアーキテクチャを、測定可能なパフォーマンス、堅牢なシステム、高品質なUX実行へと落とし込みます。グローバルチームとリモートワークの経験があります。",
     learnMore: "詳しく見る",
     downloadResume: "履歴書をダウンロード",
+    talkToAgent: "Firnazエージェントと話す",
     languageLabel: "言語",
   },
   about: {

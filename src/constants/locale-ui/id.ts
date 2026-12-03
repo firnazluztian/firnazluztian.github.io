@@ -18,6 +18,7 @@ export const uiId: PortfolioUi = {
       "Arsitektur frontend untuk produk berskala tinggi, diwujudkan sebagai performa terukur, sistem yang tangguh, dan eksekusi UX premium. Berpengalaman di tim global dan kerja remote.",
     learnMore: "Pelajari Lebih Lanjut",
     downloadResume: "Unduh Resume",
+    talkToAgent: "Ngobrol dengan agen Firnaz",
     languageLabel: "Bahasa",
   },
   about: {
